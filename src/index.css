@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #071d2c;
+  --color-navy-mid: #0e2c40;
+  --color-medical-blue: #1e6685;
+  --color-cream-canvas: #f7f5ef;
+  --color-soft-beige: #eae4d9;
+  --color-teal-accent: #6eaaa5;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #071d2c;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #071d2c;
+    color: #071d2c;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #6eaaa5;
+    outline-offset: 2px;
+  }
+}
+
+.glass-surface-dark {
+  background: linear-gradient(145deg, rgba(16, 48, 70, 0.56), rgba(7, 29, 44, 0.42));
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-surface-light {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.86), rgba(247, 245, 239, 0.72));
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.editorial-panel {
+  border-radius: 26px;
+}
+
+@media (min-width: 1024px) {
+  .editorial-panel {
+    border-radius: 34px;
+  }
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

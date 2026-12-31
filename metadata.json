@@ -1,0 +1,6 @@
+{
+  "name": "Bhavika Healthcare & Medical Store",
+  "description": "Local healthcare clinic and medical store in Banwarla, Rajasthan offering BP checking, blood sugar testing, general medicines, and WhatsApp appointment enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
